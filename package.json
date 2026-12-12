@@ -1,0 +1,21 @@
+{
+  "name": "optrix",
+  "version": "0.1.0",
+  "description": "OPTRIX: Orchestrated Planning, Task Routing, Review, Intelligence & eXecution. One goal in Claude Code, twelve least-privilege helpers, a guard written in code, independent review, and self-improvement that must pass tests and your sign-off.",
+  "type": "module",
+  "bin": { "optrix": "cli/optrix.mjs" },
+  "files": ["cli", "src", "hooks", "agents", "commands", "skills", "evals", "templates", "assets", "scripts", ".claude-plugin", "integrity.json", "action.yml", "README.md", "SECURITY.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "integrity": "node scripts/integrity.mjs",
+    "lint": "node cli/optrix.mjs doctor --ci",
+    "prepublishOnly": "node scripts/integrity.mjs && node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["claude-code", "claude-code-plugin", "subagents", "multi-agent", "orchestration", "guardrails", "prompt-injection", "hooks", "ai-agents", "evals", "security"],
+  "author": "Athul Iyju Jacob <aijacob@oldport.ae> (https://athuliyjujacob.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/aijacob/optrix.git" },
+  "homepage": "https://github.com/aijacob/optrix#readme",
+  "bugs": { "url": "https://github.com/aijacob/optrix/issues" }
+}

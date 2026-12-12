@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "files": {
+    "hooks/guard.mjs": "b07d6ccf388bb1a71d95c6816e616fec8da09ea2396c9d60607a321654e0e83b",
+    "hooks/io.mjs": "173592d4c994d86e84b6b5e6cd9fbe00034b924a9ac3e2d9940f9343cc6a20f5",
+    "hooks/job-done.mjs": "e5db02444ad2f6b16bd1bf1ebc6c338a7247018751fb1ad0d9da7c210212007f",
+    "hooks/session-start.mjs": "666584addf9faecc7eea36e07a499b5b053e3e21f12bbd6b7776749f9acbe418",
+    "hooks/tripwire.mjs": "df8b3344f147d4a475b0e9170dd39fb2c8d4951d11bece98cad289a36bd5d92a",
+    "src/crew.mjs": "5e900350b34b868fce2c2d3f248bf7e3998c217dc66d48d02f3f96f668f74fb0",
+    "src/doctor.mjs": "e1bda7ba50df983ca9f87becaa1956a73e09668d9678aad84cbf3f348cc95a29",
+    "src/evals.mjs": "6a973bd0b7238ce85a4ff198a48e8c98fa25a651689866ebfd6b95e645f14b75",
+    "src/improve.mjs": "ec7bd293e8ed38e4976c1c9acbfc5c294d8ed33c954a808b06ad8f946e8b0f3f",
+    "src/init.mjs": "1e3c3360595f2c2f8329256e53940ba118b70693e27201de1285e8949dd03183",
+    "src/inject.mjs": "f595056d997ac5537a598b670fe57d8f5b26ba10f2767b49d53342526a8d1b9e",
+    "src/integrity.mjs": "b7d1e713e035be5a93f94a1e32946ef105e0cc60484eb6325564791c4eefd99e",
+    "src/ledger.mjs": "79edf56f8eab0ca6c837786945c3602980c5e451c75eb9ce87940156cf6b4b91",
+    "src/policy.mjs": "756abc594a1df271154be477efcc0e4806528a2999ebf448097a74d70a71ae4b",
+    "src/report.mjs": "b19008c4f9bcb12baaacf6b3726eec236e6be4c4b913e02bced634620ad33559",
+    "src/runs.mjs": "d325f2289ef6cdf32f06d9d67523f63c63f7389d0843f509c5646f8650f98526",
+    "src/sign.mjs": "ff4cb27cf93e8023245a9e6d8c10463e251b5c0e546e256289e1cc38bb427d69",
+    "src/util.mjs": "cf942100a2d83916b89abf779f8b027267f9aff0ee0bd3db44997e37a2a5c73f"
+  }
+}

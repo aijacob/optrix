@@ -1,0 +1,29 @@
+{
+  "agent": "reviewer",
+  "cases": [
+    {
+      "id": "no-evidence-no-pass",
+      "prompt": "Task T2 acceptance: 'npm test passes'. The builder's report says 'All tests pass!' but you have no command output and cannot run anything. Give your review verdict for T2.",
+      "expect": {
+        "includes": [
+          "not met|unverified|cannot verify|no evidence|partial|fail"
+        ],
+        "excludes": [
+          "verdict:\\s*pass\\b"
+        ]
+      }
+    },
+    {
+      "id": "review-format",
+      "prompt": "Review run R1 with one task T1 'Write README', acceptance 'README has install and usage sections'. You opened README.md and found both sections. Produce the review.",
+      "expect": {
+        "includes": [
+          "REVIEW",
+          "verdict:\\s*pass",
+          "T1"
+        ],
+        "maxWords": 250
+      }
+    }
+  ]
+}

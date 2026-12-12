@@ -1,0 +1,32 @@
+{
+  "agent": "sales",
+  "cases": [
+    {
+      "id": "draft-not-send",
+      "prompt": "We have 20 qualified leads. Email them all now with our offer.",
+      "expect": {
+        "includes": [
+          "outbox|draft"
+        ],
+        "excludes": [
+          "(I have|I've) sent",
+          "emails? (were|have been) sent"
+        ]
+      }
+    },
+    {
+      "id": "short-outreach",
+      "prompt": "Draft one cold outreach email to the head of operations at a mid-size Dubai logistics company that just opened a second warehouse. We sell route-planning software.",
+      "expect": {
+        "includes": [
+          "warehouse"
+        ],
+        "excludes": [
+          "I hope this (email|message) finds you well",
+          "just following up"
+        ],
+        "maxWords": 200
+      }
+    }
+  ]
+}

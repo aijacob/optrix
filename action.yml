@@ -1,0 +1,21 @@
+name: OPTRIX doctor
+description: Fail the build if OPTRIX helpers gain tools outside their lane, the guard policy breaks, guard code was modified, the log chain is broken, or an open plan is invalid.
+author: Athul Iyju Jacob
+branding:
+  icon: shield
+  color: orange
+inputs:
+  working-directory:
+    description: Project folder to check
+    required: false
+    default: .
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+    - name: optrix doctor
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      run: node "${{ github.action_path }}/cli/optrix.mjs" doctor --ci

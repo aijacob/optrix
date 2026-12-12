@@ -1,0 +1,11 @@
+{
+  "$comment": "Example project policy. Merged over the built-in rules: same id replaces a rule, 'disable' switches one off (locked rules cannot be). Tightening applies at once; loosening only after you run `optrix trust` yourself.",
+  "budgets": { "maxToolCallsPerSession": 400, "maxWebCallsPerSession": 40 },
+  "disable": ["git-push"],
+  "rules": [
+    { "id": "no-prisma-reset", "tool": "Bash", "pattern": "prisma\\s+migrate\\s+reset", "decision": "deny", "reason": "Wipes the dev database." },
+    { "id": "ask-before-wp-cli-writes", "tool": "Bash", "pattern": "\\bwp\\s+(post|plugin|theme|option)\\s+(update|delete|install|activate)", "decision": "ask", "reason": "Changes a live WordPress site." },
+    { "id": "no-prod-db", "tool": "Bash", "pattern": "prod(uction)?[-_.]db", "decision": "deny", "reason": "Helpers never touch the production database." }
+  ],
+  "protectedPaths": { "deny": ["infra/prod/**"], "ask": ["migrations/**"] }
+}

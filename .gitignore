@@ -1,0 +1,6 @@
+node_modules/
+.optrix/ledger/
+.optrix/report.html
+.optrix/runtime/
+*.log
+.DS_Store

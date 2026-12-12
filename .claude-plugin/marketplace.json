@@ -1,0 +1,34 @@
+{
+  "name": "optrix",
+  "owner": {
+    "name": "Athul Iyju Jacob",
+    "email": "aijacob@oldport.ae"
+  },
+  "metadata": {
+    "description": "OPTRIX: a governed team of Claude Code helpers."
+  },
+  "plugins": [
+    {
+      "name": "optrix",
+      "source": "./",
+      "description": "Orchestrated Planning, Task Routing, Review, Intelligence & eXecution. One goal, twelve least-privilege Claude Code helpers, a guard written in code with locked rules, helper lanes and a prompt-injection tripwire, independent review, a tamper-evident log, and self-improvement that must pass tests and your sign-off.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Athul Iyju Jacob"
+      },
+      "homepage": "https://github.com/aijacob/optrix",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "multi-agent",
+        "subagents",
+        "orchestration",
+        "guardrails",
+        "prompt-injection",
+        "hooks",
+        "evals",
+        "security"
+      ]
+    }
+  ]
+}
