@@ -1,5 +1,5 @@
 {
-  "name": "optrix",
+  "name": "@aijacob/optrix",
   "version": "0.1.0",
   "description": "OPTRIX: Orchestrated Planning, Task Routing, Review, Intelligence & eXecution. One goal in Claude Code, twelve least-privilege helpers, a guard written in code, independent review, and self-improvement that must pass tests and your sign-off.",
   "type": "module",

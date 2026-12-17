@@ -197,11 +197,11 @@ const READONLY_CMD = new RegExp('^(?:' + [
   R`node\s+--test\b`, R`(?:python3?\s+-m\s+)?(?:pytest|unittest|mypy|ruff\s+check)\b`,
   R`go\s+(?:test|vet|build)\b`, R`cargo\s+(?:test|check|clippy|build)\b`, R`dotnet\s+(?:test|build)\b`,
   R`git\s+(?:status|diff|log|show|ls-files|rev-parse|blame|branch\s*$)`,
-  R`(?:npx\s+(?:-y\s+)?)?optrix\s+(?:check|show|runs|next|status|verify|guard\s+test|crew|doctor)\b`,
+  R`(?:npx\s+(?:-y\s+)?)?(?:@aijacob\/)?optrix\s+(?:check|show|runs|next|status|verify|guard\s+test|crew|doctor)\b`,
   R`(?:cat|head|tail|ls|wc|grep|rg|find|jq|stat|file|tree|diff|sort|uniq|echo|pwd|which|type|less|more|Get-Content|Get-ChildItem|Select-String)\b`,
 ].join('|') + ')', 'i');
 
-const IMPROVER_CMD = /^(?:npx\s+(?:-y\s+)?)?optrix\s+(?:improve\s+(?:evidence|new|test|list)|eval|check|show|runs|status|guard\s+test|crew|doctor)\b/i;
+const IMPROVER_CMD = /^(?:npx\s+(?:-y\s+)?)?(?:@aijacob\/)?optrix\s+(?:improve\s+(?:evidence|new|test|list)|eval|check|show|runs|status|guard\s+test|crew|doctor)\b/i;
 
 function shellLane(mode, command) {
   if (mode === 'full') return null;
