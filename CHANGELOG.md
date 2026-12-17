@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Published on npm as `@aijacob/optrix` (npm refused the plain `optrix` name as too close to an existing package). Run it with `npx @aijacob/optrix`; the guard treats `npx @aijacob/optrix ...` the same as `optrix ...`.
+
 ## 0.1.0 (2026-12-12)
 
 First release of OPTRIX: Orchestrated Planning, Task Routing, Review, Intelligence & eXecution.

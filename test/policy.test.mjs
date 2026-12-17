@@ -115,6 +115,8 @@ test('helper lanes are enforced on top of tool lists', () => {
   assert.equal(as('optrix:researcher', 'Bash', { command: 'ls' }), 'deny');
   assert.equal(as('optrix:reviewer', 'Bash', { command: 'npm test' }), null);
   assert.equal(as('optrix:reviewer', 'Bash', { command: 'git diff HEAD~1 | head -50' }), null);
+  assert.equal(as('optrix:reviewer', 'Bash', { command: 'npx @aijacob/optrix status' }), null);
+  assert.equal(as('optrix:reviewer', 'Bash', { command: 'npx @aijacob/optrix trust' }), 'deny');
   assert.equal(as('optrix:reviewer', 'Bash', { command: 'npm install left-pad' }), 'deny');
   assert.equal(as('optrix:reviewer', 'Bash', { command: 'echo fixed > src/a.js' }), 'deny');
   assert.equal(as('optrix:reviewer', 'Bash', { command: 'find . -name "*.tmp" -delete' }), 'deny');

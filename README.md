@@ -60,7 +60,7 @@ The first run creates a `.optrix/` folder in the project. That switches the guar
 **Without the plugin.** Copy the helpers, skill, commands and guard into one project:
 
 ```bash
-npx optrix init --vendor
+npx @aijacob/optrix init --vendor
 ```
 
 macOS, Linux and Windows (Claude Code runs hooks through Git Bash on Windows). Node 18+. Zero dependencies.
