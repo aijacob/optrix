@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Published on npm as `@aijacob/optrix` (npm refused the plain `optrix` name as too close to an existing package). Run it with `npx @aijacob/optrix`; the guard treats `npx @aijacob/optrix ...` the same as `optrix ...`.
+- The npm package name is now `@aijacob/optrix`. It is not on npm yet, so install from GitHub with `npx github:aijacob/optrix`. The guard treats `npx @aijacob/optrix ...` the same as `optrix ...`.
 
 ## 0.1.0 (2026-12-12)
 
